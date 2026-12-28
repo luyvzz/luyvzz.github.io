@@ -23,7 +23,7 @@ jobs:
         run: |
           mkdir -p dist/data
           cp index.html site.css site.js favicon.svg dist/
-          cp data/status.json dist/data/
+          cp data/status.json data/follow-up.json dist/data/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

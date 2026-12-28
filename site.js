@@ -10,6 +10,8 @@ const stamp = value => value ? new Intl.DateTimeFormat("zh-CN", {
 }).format(new Date(value)) : "—";
 let data;
 let received = false;
+let followUp = [];
+let restrictToFollowUp = false;
 const badge = state => {
   const node = make("span", state, "badge");
   node.dataset.state = state;
@@ -53,16 +55,37 @@ function renderTasks() {
   const query = byId("search").value.trim().toLowerCase();
   const state = byId("filter").value;
   const list = byId("task-list");
-  const tasks = data.tasks.filter(t => (!state || state === t.state) &&
-    [t.id,t.title,t.owner,t.area].some(value => value.toLowerCase().includes(query)));
-  byId("task-count").textContent = "显示 " + tasks.length + " / " + data.tasks.length + " 项";
+  const live = new Map(data.tasks.map(task => [task.id, task]));
+  const planned = followUp.map(plan => ({...plan, ...live.get(plan.id)}));
+  const plannedIds = new Set(planned.map(task => task.id));
+  const available = restrictToFollowUp ? planned :
+    [...data.tasks.filter(task => !plannedIds.has(task.id)), ...planned];
+  const tasks = available.filter(task => (!state || state === task.state) &&
+    [task.id, task.title, task.owner, task.area, task.priority, task.depends, task.work, task.accept]
+      .some(value => value?.toLowerCase().includes(query)));
+  byId("task-count").textContent = "显示 " + tasks.length + " / " + available.length + " 项";
+  const expanded = new Set(Array.from(list.querySelectorAll("details[open]"), item => item.dataset.task));
   list.replaceChildren();
   if (!tasks.length) list.append(make("li", "没有匹配任务。", "muted"));
   for (const t of tasks) {
     const li = make("li");
     const title = make("div", "", "row-title");
     title.append(make("strong", t.id + " · " + t.title), badge(t.state));
-    li.append(title, make("div", t.area + " · 负责人 " + t.owner + (t.depends === "—" ? "" : " · 依赖 " + t.depends), "muted"));
+    const priority = t.priority ? " · " + t.priority : "";
+    li.append(title, make("div", t.area + priority + " · 负责人 " + t.owner +
+      (t.depends === "—" ? "" : " · 依赖 " + t.depends), "muted"));
+    if (t.work && t.accept) {
+      const details = make("details", "", "task-details");
+      details.dataset.task = t.id;
+      details.open = expanded.has(t.id);
+      details.append(make("summary", "实施方案与验收标准"));
+      for (const [label, content] of [["实施", t.work], ["验收", t.accept]]) {
+        const paragraph = make("p");
+        paragraph.append(make("strong", label), document.createTextNode(content));
+        details.append(paragraph);
+      }
+      li.append(details);
+    }
     list.append(li);
   }
 }
@@ -84,7 +107,7 @@ function renderActivity() {
 }
 
 function renderSnapshot() {
-  const open = data.tasks.filter(t => !t.id.includes("-"));
+  const open = data.tasks.filter(t => /^T\d{2}$/.test(t.id));
   byId("task-summary").textContent = open.filter(t => t.state === "已验收").length + " / " + open.length;
   byId("git-summary").textContent = stamp(data.github.updated);
   byId("snapshot").textContent = "快照 " + stamp(data.updated) + "（北京时间） · 页面每分钟检查更新";
@@ -101,7 +124,13 @@ async function refresh() {
   if (byId("refresh").disabled) return;
   byId("refresh").disabled = true;
   try {
-    const response = await fetch("data/status.json", {cache:"no-store"});
+    const [response, planned] = await Promise.all([
+      fetch("data/status.json", {cache:"no-store"}),
+      fetch("data/follow-up.json", {cache:"no-store"})
+        .then(response => response.ok ? response.json() : followUp)
+        .catch(() => followUp),
+    ]);
+    if (Array.isArray(planned)) followUp = planned;
     if (!response.ok) throw new Error("status unavailable");
     const snapshot = await response.json();
     if (snapshot.version !== 1) throw new Error("unsupported schema");
@@ -116,6 +145,11 @@ async function refresh() {
 }
 
 byId("refresh").addEventListener("click", refresh);
+byId("follow-up-filter").addEventListener("click", event => {
+  restrictToFollowUp = !restrictToFollowUp;
+  event.currentTarget.setAttribute("aria-pressed", String(restrictToFollowUp));
+  if (data) renderTasks();
+});
 byId("search").addEventListener("input", () => data && renderTasks());
 byId("filter").addEventListener("change", () => data && renderTasks());
 byId("people").addEventListener("change", () => data && renderActivity());

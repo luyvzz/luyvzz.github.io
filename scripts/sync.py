@@ -46,7 +46,7 @@ def github(path, token, **params):
 def parse_tasks(markdown):
     tasks = []
     for line in markdown.splitlines():
-        if not re.match(r"^\| T\d{2}(?:-[A-Z])? \|", line):
+        if not re.match(r"^\| [TX]\d{2}(?:-[A-Z])? \|", line):
             continue
         task, title, depends, area, owner, state, *_ = (col.strip() for col in line.split("|")[1:])
         tasks.append(dict(id=task, title=title, depends=depends, area=area, owner=owner, state=state))

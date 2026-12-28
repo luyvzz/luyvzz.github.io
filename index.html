@@ -45,8 +45,9 @@
         </section>
         <section id="tasks" aria-labelledby="tasks-title">
           <header class="heading"><span class="code">02</span><h2 id="tasks-title">研发与论文任务</h2></header>
-          <div class="filters"><label>搜索任务<input id="search" type="search" placeholder="输入任务编号、名称或负责人"></label><label>状态<select id="filter"><option value="">全部</option><option>已验收</option><option>进行中</option><option>待复核</option><option>可认领</option><option>待依赖</option></select></label></div>
-          <p id="task-count" class="muted"></p><ul id="task-list" class="rows"></ul>
+          <p class="task-scope"><button id="follow-up-filter" class="outline" type="button" aria-pressed="false" aria-controls="task-list">只看后续实验</button></p>
+          <div class="filters"><label>搜索任务<input id="search" type="search" placeholder="输入任务编号、名称或负责人"></label><label>状态<select id="filter"><option value="">全部</option><option>已验收</option><option>已结项</option><option>进行中</option><option>待复核</option><option>可认领</option><option>待依赖</option></select></label></div>
+          <p id="task-count" class="muted" aria-live="polite"></p><ul id="task-list" class="rows"></ul>
         </section>
       </div>
       <aside id="activity" aria-labelledby="activity-title">

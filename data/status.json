@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28T11:47:14+00:00",
+  "updated": "2026-12-28T12:06:32+00:00",
   "tasks": [
     {
       "id": "T01",
@@ -244,8 +244,15 @@
     }
   ],
   "github": {
-    "updated": "2026-12-28T11:47:14+00:00",
+    "updated": "2026-12-28T12:06:32+00:00",
     "activity": [
+      {
+        "actor": "xibingzhijie",
+        "kind": "创建 PR",
+        "title": "PR #29",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/29",
+        "at": "2026-12-28T11:47:16Z"
+      },
       {
         "actor": "xibingzhijie",
         "kind": "创建 PR",
@@ -812,12 +819,12 @@
     "state": "已读取",
     "active": {
       "id": "t13-v1-003",
-      "completed": 259,
+      "completed": 295,
       "total": 720,
-      "main": 194,
-      "ablation": 65,
+      "main": 221,
+      "ablation": 74,
       "state": "采集中",
-      "updated": "2026-12-28T11:46:58+00:00"
+      "updated": "2026-12-28T12:06:12+00:00"
     },
     "history": [
       {

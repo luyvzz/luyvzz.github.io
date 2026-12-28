@@ -4,7 +4,7 @@
 
 ## 本机预览
 
-在站点仓库根目录运行 `python -m http.server 8000`，打开 `http://localhost:8000`。页面每分钟重新读取 `data/status.json`。本机数据距最后记录超过 15 分钟时，正在采集的状态显示为「等待本机更新」。
+在站点仓库根目录运行 `python -m http.server 8000`，打开 `http://localhost:8000`。页面每分钟重新读取 `data/status.json`。本机数据距最后记录超过 45 分钟时，正在采集的状态显示为「等待本机更新」。
 
 ## Dot 接入
 
@@ -16,7 +16,7 @@
 ./scripts/publish.ps1 -RunRoot '\\wsl.localhost\Ubuntu-24.04\home\administrator\fd-rua-t14-run\paper-01\experiments\runs\formal' -Allocation 'C:\Users\Administrator\Desktop\科研\ros+rua\paper-01\experiments\protocols\t13-v1\allocation.csv'
 ~~~
 
-Dot 可每 10 分钟调用一次。每次运行会读取最新实验批次和 GitHub 记录，只提交公开快照，再由 Pages 工作流部署。同步失败时保留上次发布内容。发布账号需要站点仓库写入权限。若 Dot 仅负责采集，可直接调用 `python scripts/sync.py --run-root <目录> --allocation <文件>`，再由独立发布流程提交 `data/status.json`。
+本机定时任务每 30 分钟调用一次。每次运行会读取最新实验批次和 GitHub 记录，只提交公开快照，再由 Pages 工作流部署。同步失败时保留上次发布内容。发布账号需要站点仓库写入权限。若 Dot 仅负责采集，可直接调用 `python scripts/sync.py --run-root <目录> --allocation <文件>`，再由独立发布流程提交 `data/status.json`。
 
 ## 数据格式
 

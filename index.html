@@ -1,102 +1,50 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="鹿屿の博客，luyvzz 的个人资料、具身智能、AI、嵌入式、机器人视觉、开源项目与个人随笔。" />
-  <meta name="theme-color" content="#020806" />
-  <meta property="og:title" content="鹿屿の博客 | Embodied AI Lab" />
-  <meta property="og:description" content="一个大学生开发者的具身智能、AI 与开源项目实验场。" />
-  <meta property="og:image" content="assets/images/hero-embodied-ai-lab.webp" />
-  <title>鹿屿の博客 | Embodied AI Lab</title>
-  <link rel="icon" href="assets/images/avatar-gpt-image-2-icon.png" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="FD-RUA 科研项目的实验进度、任务看板和协作活动。">
+  <title>FD-RUA｜科研进度</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
 </head>
 <body>
-  <canvas id="neuralCanvas" aria-hidden="true"></canvas>
-  <div class="atmosphere" aria-hidden="true"></div>
-  <div class="cursor-light" aria-hidden="true"></div>
-  <a class="skip-link" href="#main">跳到正文</a>
-
-  <header class="topbar" aria-label="顶部导航">
-    <a class="brandmark" href="#home" data-route="home"><span>鹿屿</span><small>Embodied AI</small></a>
-    <nav class="top-nav" aria-label="站点导航">
-      <a href="#home" data-route="home">Home</a>
-      <a href="#posts" data-route="posts">Notes</a>
-      <a href="#projects" data-route="projects">Builds</a>
-      <a href="#about" data-route="about">About</a>
-      <a href="#archives" data-route="archives">Timeline</a>
-      <a href="#friends" data-route="friends">Links</a>
-    </nav>
-    <button class="theme-toggle" type="button" aria-label="切换深色模式">MODE</button>
-  </header>
-
-  <div class="shell">
-    <aside class="profile-card reveal" aria-label="个人资料">
-      <div class="avatar-frame orbital-avatar">
-        <img src="assets/images/avatar-gpt-image-2.webp" alt="luyvzz 的猫咪头像，gpt-image-2 赛博具身智能风格" />
-        <span class="scan-line kinetic-scan" aria-hidden="true"></span>
-      </div>
-      <p class="eyebrow">luyvzz / embodied intelligence</p>
-      <h1>鹿屿の博客</h1>
-      <p class="subtitle">AI × Embodied Agents × Robot Vision</p>
-      <p class="bio">这里不是普通个人主页，而是一个持续进化的个人实验室：把模型、传感器、嵌入式系统和开源工具连接到真实世界。</p>
-      <div class="profile-actions">
-        <a class="button primary magnetic" href="https://github.com/luyvzz">GitHub</a>
-        <a class="button ghost magnetic" href="#projects" data-route="projects">看项目</a>
-      </div>
-    </aside>
-
-    <main id="main" class="content" tabindex="-1">
-      <section id="home" class="view active" aria-labelledby="home-title">
-        <article class="hero-card terminal-card reveal">
-          <div class="hero-copy">
-            <p class="eyebrow">Personal Lab / AI Control Surface</p>
-            <h2 id="home-title" class="kinetic-title">AI 即具身</h2>
-            <p class="lead">让 AI 长出感知、记忆与行动。我在这里记录具身智能、嵌入式和机器人视觉的学习与构建：从一个工具、一段调试日志，到真正能被别人理解的开源作品。</p>
-            <div class="hero-meta"><span>Embodied AI</span><span>Robot Vision</span><span>Edge Compute</span><span>Open Source</span></div>
-          </div>
-          <div class="hero-visual" aria-label="具身智能控制台示意图">
-            <div class="hud-top"><span>LUYU.OS</span><span>ONLINE</span></div>
-            <div class="model-badge">GPT-IMAGE-2 / MCP VISUAL PIPELINE</div>
-            <div class="sensor-core"><img src="assets/images/avatar-gpt-image-2.webp" alt="gpt-image-2 生成的猫咪具身智能头像" /></div>
-            <div class="signal-bars"><i></i><i></i><i></i><i></i><i></i></div>
-            <pre>vision.stream   online
-image.model     gpt-image-2
-robot.policy    learning
-world.memory    syncing</pre>
-          </div>
-        </article>
-
-        <section class="section-block reveal" aria-labelledby="latest-title">
-          <div class="section-heading"><p class="section-kicker">01 / Thought Stream</p><h2 id="latest-title">最近文章</h2><a href="#posts" data-route="posts">查看全部</a></div>
-          <div class="post-list" id="latest-posts"></div>
+  <a class="skip" href="#main">跳到进度</a>
+  <header class="top"><div class="wrap bar"><a class="brand" href="./"><img src="favicon.svg" alt="">FD-RUA</a><nav aria-label="页面导航"><a href="#experiments">实验</a><a href="#tasks">任务</a><a href="#activity">协作</a></nav></div></header>
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <div class="eyebrow">异构机器人 · 全双工智能体执行</div>
+      <h1 id="title">科研进度看板</h1>
+      <p>跟踪轮式、四足与机械臂的仿真实验、研发任务和 GitHub 协作。</p>
+      <div class="actions"><span id="snapshot" role="status">正在读取进度快照…</span><button id="refresh" type="button">刷新数据</button></div>
+    </section>
+    <section class="summary" aria-label="项目摘要">
+      <div><span>实验批次</span><strong id="run-summary">—</strong></div>
+      <div><span>主线任务验收</span><strong id="task-summary">—</strong></div>
+      <div><span>GitHub 最近同步</span><strong id="git-summary">—</strong></div>
+    </section>
+    <div class="columns">
+      <div>
+        <section id="experiments" aria-labelledby="exp-title">
+          <header class="heading"><span class="code">01</span><h2 id="exp-title">正式实验</h2></header>
+          <div id="run" class="panel"><p>等待实验数据。</p></div>
         </section>
-        <section class="section-block reveal" aria-labelledby="project-title">
-          <div class="section-heading"><p class="section-kicker">02 / Build Log</p><h2 id="project-title">项目展台</h2><a href="#projects" data-route="projects">更多项目</a></div>
-          <div class="project-grid" id="home-projects"></div>
+        <section id="tasks" aria-labelledby="tasks-title">
+          <header class="heading"><span class="code">02</span><h2 id="tasks-title">研发与论文任务</h2></header>
+          <div class="filters"><label>搜索任务<input id="search" type="search" placeholder="输入任务编号、名称或负责人"></label><label>状态<select id="filter"><option value="">全部</option><option>已验收</option><option>进行中</option><option>待复核</option><option>可认领</option><option>待依赖</option></select></label></div>
+          <p id="task-count" class="muted"></p><ul id="task-list" class="rows"></ul>
         </section>
-      </section>
-
-      <section id="posts" class="view" aria-labelledby="posts-title">
-        <div class="section-heading page-heading reveal"><div><p class="section-kicker">Essays</p><h2 id="posts-title">个人随笔</h2></div><label class="search-box"><span>搜索</span><input id="searchInput" type="search" placeholder="输入具身智能、AI、机器人视觉..." /></label></div>
-        <div class="post-list" id="all-posts"></div>
-      </section>
-      <section id="projects" class="view" aria-labelledby="projects-title"><div class="section-heading reveal"><p class="section-kicker">Open Source Lab</p><h2 id="projects-title">开源项目</h2></div><div class="project-grid" id="all-projects"></div></section>
-      <section id="about" class="view" aria-labelledby="about-title"><div class="section-heading reveal"><p class="section-kicker">About</p><h2 id="about-title">关于我</h2></div><article class="article-card prose reveal"><p>你好，我是 luyvzz，一名正在搭建个人开源生态的大学生开发者。</p><p>我目前关注具身智能、AI、嵌入式和机器人视觉。这个博客会放一些个人资料，也会记录项目从想法到能跑起来的过程。</p><p>这个站点和 GitHub 主页一起组成我的公开入口。面试官可以从这里看到我做过什么，开发者可以从这里找到项目背景，我自己也可以回头看每一次折腾留下了什么。</p></article></section>
-      <section id="archives" class="view" aria-labelledby="archives-title"><div class="section-heading reveal"><p class="section-kicker">Timeline</p><h2 id="archives-title">归档</h2></div><div class="timeline" id="archive-list"></div></section>
-      <section id="tags" class="view" aria-labelledby="tags-title"><div class="section-heading reveal"><p class="section-kicker">Tags</p><h2 id="tags-title">标签</h2></div><div class="tag-cloud" id="tag-cloud"></div></section>
-      <section id="friends" class="view" aria-labelledby="friends-title"><div class="section-heading reveal"><p class="section-kicker">Links</p><h2 id="friends-title">友链</h2></div><div class="project-grid"><article class="project-card reveal"><span class="project-icon">↗</span><h3>zuoliangyu</h3><p>这个博客视觉方向的参考站点。</p><a href="https://zuoliangyu.github.io/">访问站点</a></article><article class="project-card reveal"><span class="project-icon">⌘</span><h3>luyvzz GitHub</h3><p>我的开源项目和 Profile 首页。</p><a href="https://github.com/luyvzz">访问 GitHub</a></article></div></section>
-    </main>
-
-    <aside class="right-rail reveal" aria-label="侧边信息">
-      <section class="widget status-widget"><h2>Telemetry</h2><p><span></span> lab online</p><p><span></span> vision buffer ready</p><p><span></span> agent memory syncing</p></section>
-      <section class="widget"><h2>Search</h2><input id="railSearch" type="search" placeholder="搜索文章和项目" /></section>
-      <section class="widget"><h2>Now</h2><ul class="clean-list"><li>整理 GitHub 开源生态</li><li>学习具身智能与机器人视觉</li><li>把小工具包装成作品</li></ul></section>
-      <section class="widget"><h2>Tags</h2><div class="mini-tags" id="rail-tags"></div></section>
-    </aside>
-  </div>
-  <footer class="footer"><span>© 2026 鹿屿の博客</span><span>Embodied AI notes from sensors to software.</span></footer>
-  <script src="assets/js/main.js"></script>
+      </div>
+      <aside id="activity" aria-labelledby="activity-title">
+        <header class="heading"><span class="code">03</span><h2 id="activity-title">协作活动</h2></header>
+        <p class="muted">来自项目仓库的 PR 和评审。按 GitHub 账号筛选。</p>
+        <label>协作者<select id="people"><option value="">全部</option></select></label>
+        <ul id="activity-list" class="timeline"></ul>
+      </aside>
+    </div>
+  </main>
+  <footer><div class="wrap">FD-RUA · Ubuntu 24.04 / ROS 2 Jazzy / Webots <a href="data/status.json">数据快照 JSON</a></div></footer>
+  <noscript>请启用 JavaScript，或打开 <a href="data/status.json">进展快照</a>。</noscript>
 </body>
 </html>

@@ -40,6 +40,13 @@ button:hover{background:var(--accent)}
 label{display:block;font-size:.875rem;color:var(--muted)}
 input,select{display:block;width:100%;min-height:42px;background:#fffef9;border:1px solid #9da99b;border-radius:4px;padding:.35rem .6rem}
 .muted{font-size:.88rem}
+.task-scope{margin-bottom:.65rem}
+.outline{color:var(--forest);background:transparent;border-color:var(--accent)}
+.outline:hover,.outline[aria-pressed="true"]{color:white;background:var(--forest)}
+.task-details{margin:.4rem 0 0;padding:.35rem .7rem;background:var(--wash);border-radius:4px}
+.task-details summary{cursor:pointer;color:var(--forest);font-size:.9rem}
+.task-details p{margin:.35rem 0;font-size:.92rem}
+.task-details p strong{margin-right:.45em}
 aside>label{margin:1rem 0}
 .rows,.timeline{list-style:none;padding:0;margin:.5rem 0 0}
 .rows li,.timeline li{border-bottom:1px solid var(--line);padding:.7rem 0;overflow-wrap:anywhere}

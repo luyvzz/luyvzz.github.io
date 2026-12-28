@@ -11,7 +11,7 @@
 </head>
 <body>
   <a class="skip" href="#main">跳到进度</a>
-  <header class="top"><div class="wrap bar"><a class="brand" href="./"><img src="favicon.svg" alt="">FD-RUA</a><nav aria-label="页面导航"><a href="#experiments">实验</a><a href="#tasks">任务</a><a href="#activity">协作</a></nav></div></header>
+  <header class="top"><div class="wrap bar"><a class="brand" href="./"><img src="favicon.svg" alt="">FD-RUA</a><nav aria-label="页面导航"><a href="#experiments">实验</a><a href="#tasks">任务</a><a href="#roadmap">后续计划</a><a href="#activity">协作</a></nav></div></header>
   <main id="main" class="wrap">
     <section class="intro" aria-labelledby="title">
       <div class="eyebrow">异构机器人 · 全双工智能体执行</div>
@@ -29,6 +29,19 @@
         <section id="experiments" aria-labelledby="exp-title">
           <header class="heading"><span class="code">01</span><h2 id="exp-title">正式实验</h2></header>
           <div id="run" class="panel"><p>等待实验数据。</p></div>
+        </section>
+        <section id="roadmap" aria-labelledby="roadmap-title">
+          <header class="heading"><h2 id="roadmap-title">后续实验计划</h2></header>
+          <div class="panel">
+            <p>正式采集结束后在本机验证 WSL NVIDIA 加速，分别实测 MuJoCo 的 Franka Panda 和 Gazebo Harmonic 的 TurtleBot 3＋Nav2。每套从 1 实例测到 2、4 实例，依据实时倍率、任务成功率和资源峰值决定是否租用服务器。</p>
+            <ul>
+              <li><strong>全双工与可靠性</strong> · 比较并发与串行规划、连续改派、迟到消息和独立资源进展。</li>
+              <li><strong>语言与负载</strong> · 比较功能等价的 Python 运行时与 Python＋C++，测吞吐量、尾延迟、CPU 和内存。</li>
+              <li><strong>公开基准</strong> · 先筛选 LIBERO-PRO 共同任务并核验 OpenRUA，再评估同模型对照和 RUABench 的环境成本。</li>
+              <li><strong>应用验证</strong> · 在仿真分拣线上复现连续插单与保持夹持，配合感知智能体动态接入的日志回放。</li>
+            </ul>
+            <p><a href="https://github.com/luyvzz/FD-RUA/blob/main/paper-01/experiments/follow-up.md">完整实验方案（项目成员可访问）</a></p>
+          </div>
         </section>
         <section id="tasks" aria-labelledby="tasks-title">
           <header class="heading"><span class="code">02</span><h2 id="tasks-title">研发与论文任务</h2></header>

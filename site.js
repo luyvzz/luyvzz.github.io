@@ -25,7 +25,7 @@ function renderRun() {
     box.append(make("p", "本机实验数据暂不可用。"));
     return;
   }
-  const stale = run.state === "采集中" && Date.now() - Date.parse(run.updated) > 15 * 60000;
+  const stale = run.state === "采集中" && Date.now() - Date.parse(run.updated) > 45 * 60000;
   const state = stale ? "等待本机更新" : run.state;
   byId("run-summary").textContent = run.completed + " / " + run.total;
   const title = make("div", "", "row-title");

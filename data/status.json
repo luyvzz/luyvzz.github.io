@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28T11:40:11+00:00",
+  "updated": "2026-12-28T11:47:14+00:00",
   "tasks": [
     {
       "id": "T01",
@@ -244,7 +244,7 @@
     }
   ],
   "github": {
-    "updated": "2026-12-28T11:40:11+00:00",
+    "updated": "2026-12-28T11:47:14+00:00",
     "activity": [
       {
         "actor": "xibingzhijie",
@@ -812,12 +812,12 @@
     "state": "已读取",
     "active": {
       "id": "t13-v1-003",
-      "completed": 245,
+      "completed": 259,
       "total": 720,
-      "main": 184,
-      "ablation": 61,
+      "main": 194,
+      "ablation": 65,
       "state": "采集中",
-      "updated": "2026-12-28T11:40:06+00:00"
+      "updated": "2026-12-28T11:46:58+00:00"
     },
     "history": [
       {

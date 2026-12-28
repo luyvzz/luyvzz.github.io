@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28T15:09:32+00:00",
+  "updated": "2026-12-28T16:08:38+00:00",
   "tasks": [
     {
       "id": "T01",
@@ -128,7 +128,7 @@
       "depends": "T13",
       "area": "实验",
       "owner": "Codex",
-      "state": "进行中"
+      "state": "可认领"
     },
     {
       "id": "T15",
@@ -136,7 +136,7 @@
       "depends": "T13",
       "area": "实验",
       "owner": "Codex",
-      "state": "进行中"
+      "state": "可认领"
     },
     {
       "id": "T16",
@@ -244,7 +244,7 @@
     }
   ],
   "github": {
-    "updated": "2026-12-28T15:09:32+00:00",
+    "updated": "2026-12-28T16:08:36+00:00",
     "activity": [
       {
         "actor": "meltry1lis",
@@ -252,6 +252,20 @@
         "title": "PR #31",
         "url": "https://github.com/luyvzz/FD-RUA/pull/31",
         "at": "2026-12-28T14:33:12Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #30",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/30",
+        "at": "2026-12-28T14:16:17Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 当前为草稿",
+        "title": "PR #30",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/30",
+        "at": "2026-12-28T14:16:17Z"
       },
       {
         "actor": "xibingzhijie",
@@ -266,20 +280,6 @@
         "title": "PR #28",
         "url": "https://github.com/luyvzz/FD-RUA/pull/28",
         "at": "2026-12-28T09:16:03Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "创建 PR",
-        "title": "PR #27 · R/F 正式主对照 / F/P 与 F/V 配对消融",
-        "url": "https://github.com/luyvzz/FD-RUA/pull/27",
-        "at": "2026-12-28T06:42:13Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "PR 当前为草稿",
-        "title": "PR #27 · R/F 正式主对照 / F/P 与 F/V 配对消融",
-        "url": "https://github.com/luyvzz/FD-RUA/pull/27",
-        "at": "2026-12-28T06:42:13Z"
       },
       {
         "actor": "luyvzz",
@@ -826,12 +826,12 @@
     "state": "已读取",
     "active": {
       "id": "t13-v1-003",
-      "completed": 659,
+      "completed": 678,
       "total": 720,
-      "main": 496,
-      "ablation": 163,
-      "state": "采集中",
-      "updated": "2026-12-28T15:09:23+00:00"
+      "main": 511,
+      "ablation": 167,
+      "state": "停机并隔离",
+      "updated": "2026-12-28T15:19:04+00:00"
     },
     "history": [
       {

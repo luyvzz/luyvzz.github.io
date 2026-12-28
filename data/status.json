@@ -1,0 +1,843 @@
+{
+  "version": 1,
+  "updated": "2026-12-28T11:40:11+00:00",
+  "tasks": [
+    {
+      "id": "T01",
+      "title": "目标环境与双向示例",
+      "depends": "—",
+      "area": "环境",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T02-Q",
+      "title": "四足行走、转向、停稳和支撑反馈",
+      "depends": "T01",
+      "area": "仿真",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T02-W",
+      "title": "轮式行驶与停稳",
+      "depends": "T01",
+      "area": "仿真",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T02-M",
+      "title": "夹持、接触与转运",
+      "depends": "T01",
+      "area": "仿真",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T03",
+      "title": "英文双栏骨架、研究问题与文献对照",
+      "depends": "—",
+      "area": "写作",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T04",
+      "title": "接口、日志与连续改派示例",
+      "depends": "—",
+      "area": "接口",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T05",
+      "title": "C++/Python Action 与异常回放",
+      "depends": "T01、T04",
+      "area": "接口",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T06",
+      "title": "W 场景、独立判分与原生 R",
+      "depends": "T02-W、T05",
+      "area": "基线",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T07",
+      "title": "F 运行时、Agent SDK、分布式感知与模型网关",
+      "depends": "T05",
+      "area": "集成",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T08",
+      "title": "W 双组闭环与迁移起点快照",
+      "depends": "T06、T07",
+      "area": "集成",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T09",
+      "title": "W→Q 对照迁移与成本记录",
+      "depends": "T08、T02-Q",
+      "area": "适配",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T10",
+      "title": "M 改派与夹持交接",
+      "depends": "T08、T02-M",
+      "area": "适配",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T11",
+      "title": "批量评测、P/V 及评分自测",
+      "depends": "T08",
+      "area": "评测",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T12",
+      "title": "72 回合预实验与成本估算",
+      "depends": "T09、T10、T11",
+      "area": "评测",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T13",
+      "title": "正式协议与种子冻结",
+      "depends": "T12",
+      "area": "研究设计",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T14",
+      "title": "R/F 正式主对照",
+      "depends": "T13",
+      "area": "实验",
+      "owner": "Codex",
+      "state": "进行中"
+    },
+    {
+      "id": "T15",
+      "title": "F/P 与 F/V 配对消融",
+      "depends": "T13",
+      "area": "实验",
+      "owner": "Codex",
+      "state": "进行中"
+    },
+    {
+      "id": "T16",
+      "title": "分析脚本、主图表与结果稿",
+      "depends": "T03、T14、T15",
+      "area": "统计与写作",
+      "owner": "—",
+      "state": "待依赖"
+    },
+    {
+      "id": "T17",
+      "title": "独立复现、结论和图表核查",
+      "depends": "T16",
+      "area": "复核",
+      "owner": "—",
+      "state": "待依赖"
+    },
+    {
+      "id": "T18",
+      "title": "投稿材料、作者确认与 RA-L 回执",
+      "depends": "T17",
+      "area": "负责人",
+      "owner": "—",
+      "state": "待依赖"
+    },
+    {
+      "id": "T19",
+      "title": "决定信处理与必要的修稿",
+      "depends": "T18",
+      "area": "作者团队",
+      "owner": "—",
+      "state": "待依赖"
+    },
+    {
+      "id": "T20",
+      "title": "出版终稿与会议转交",
+      "depends": "T19",
+      "area": "负责人",
+      "owner": "—",
+      "state": "待依赖"
+    },
+    {
+      "id": "T21",
+      "title": "参会与现场展示",
+      "depends": "T20",
+      "area": "报告人",
+      "owner": "—",
+      "state": "待依赖"
+    },
+    {
+      "id": "T07-A",
+      "title": "C++17 Agent Core、注册与生命周期、重启隔离",
+      "depends": "T05",
+      "area": "SDK 核心",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T07-B",
+      "title": "事件处理、按资源仲裁与交接，回归 T05",
+      "depends": "A",
+      "area": "运行时",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T07-C",
+      "title": "分布式观测、快照与工具，注入过期和冲突",
+      "depends": "A",
+      "area": "感知",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T07-D",
+      "title": "共享异步模型网关、厂商适配与故障桩",
+      "depends": "A",
+      "area": "推理服务",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T07-E",
+      "title": "自研决策内核与测试替身可替换，隔离迟到结果",
+      "depends": "C、D",
+      "area": "决策",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T07-F",
+      "title": "C++/Python 等价示例、动态接入与退出",
+      "depends": "B、E",
+      "area": "SDK 验证",
+      "owner": "Codex",
+      "state": "已验收"
+    },
+    {
+      "id": "T07-G",
+      "title": "连续改派、独立资源、在线选择与完整证据",
+      "depends": "F",
+      "area": "集成",
+      "owner": "Codex",
+      "state": "已验收"
+    }
+  ],
+  "github": {
+    "updated": "2026-12-28T11:40:11+00:00",
+    "activity": [
+      {
+        "actor": "xibingzhijie",
+        "kind": "创建 PR",
+        "title": "PR #28",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/28",
+        "at": "2026-12-28T09:16:03Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #27 · R/F 正式主对照 / F/P 与 F/V 配对消融",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/27",
+        "at": "2026-12-28T06:42:13Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 当前为草稿",
+        "title": "PR #27 · R/F 正式主对照 / F/P 与 F/V 配对消融",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/27",
+        "at": "2026-12-28T06:42:13Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #26 · 正式协议与种子冻结",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/26",
+        "at": "2026-12-28T06:30:14Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #26 · 正式协议与种子冻结",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/26",
+        "at": "2026-12-28T06:28:38Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "正式协议与种子冻结",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/8f52318e664ea5fc0ad2dc17d45cd0c4ee5bcb52",
+        "at": "2026-12-28T06:22:26Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "正式协议与种子冻结",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/0aba952a5ded28a7cf87f39becbf85bec70bcc41",
+        "at": "2026-12-28T06:21:11Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "正式协议与种子冻结",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/3bd8ebe3aeba355c77b21abfc404a10ee0e4fbf7",
+        "at": "2026-12-28T06:20:07Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 511cb2e",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/511cb2e325f9e79a1df9b3222cbd29207e664867",
+        "at": "2026-12-28T05:59:47Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 0ab2c4f",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/0ab2c4f1b2397eff5ba77a721f443a133e5b8552",
+        "at": "2026-12-28T05:57:21Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "72 回合预实验与成本估算",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/fd2ee9568140e834a11bb700a375c1b2b05a5135",
+        "at": "2026-12-28T05:56:45Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 9ddf645",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/9ddf645d65cf21075e3fd2bc61ec087cdce238ca",
+        "at": "2026-12-28T05:55:13Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 ee96600",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/ee96600e78e94a32a8dd5260116ae5395c16ec61",
+        "at": "2026-12-28T05:54:05Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "正式协议与种子冻结",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/895e3d9f05187436cf63cd2fee55160571cbecef",
+        "at": "2026-12-28T05:49:37Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #25 · 72 回合预实验与成本估算",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/25",
+        "at": "2026-12-28T05:29:44Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "72 回合预实验与成本估算",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/39f5b197ba1802e380f10a107026706af0ce04c2",
+        "at": "2026-12-28T05:29:06Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "72 回合预实验与成本估算",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/43cc32cbd801e93bcae1ee4869d9a681a88c8320",
+        "at": "2026-12-28T05:27:39Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #25 · 72 回合预实验与成本估算",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/25",
+        "at": "2026-12-28T05:24:37Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "72 回合预实验与成本估算",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/00da5be174b783dbe97f389e3bc29edd7912c33a",
+        "at": "2026-12-28T05:23:44Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "72 回合预实验与成本估算",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/d6ad1c33265851f27adb84e2117e6e3b84a559d7",
+        "at": "2026-12-28T04:48:06Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #24 · 批量评测、P/V 及评分自测",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/24",
+        "at": "2026-12-28T04:45:46Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "批量评测、P/V 及评分自测",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/83a8ec30fd2095a8894a1fda3039c0ca651e0e19",
+        "at": "2026-12-28T04:45:24Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 d3683ed",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/d3683edafb7b2efccca9110167dd1ed36131bfba",
+        "at": "2026-12-28T04:44:32Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "批量评测、P/V 及评分自测",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/45b828c5d1252b1254fc4fb896f4869ee2172bf0",
+        "at": "2026-12-28T04:43:29Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #24 · 批量评测、P/V 及评分自测",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/24",
+        "at": "2026-12-28T04:42:52Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "批量评测、P/V 及评分自测",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/89c44a60a3ea59a57326110f2ef8d6c4771406b2",
+        "at": "2026-12-28T04:42:18Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "批量评测、P/V 及评分自测",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/b76b3d737073b4ff8434739623b4551ad27f1cf5",
+        "at": "2026-12-28T04:39:31Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "批量评测、P/V 及评分自测",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/15fb6f2614ff2ade89b0ac42f0406a4db3d87e09",
+        "at": "2026-12-28T04:35:35Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #23 · M 改派与夹持交接",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/23",
+        "at": "2026-12-28T04:26:39Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "M 改派与夹持交接",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/9123d9e3aaac810cee987647030f8ccb9a40b17b",
+        "at": "2026-12-28T04:26:14Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #23 · M 改派与夹持交接",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/23",
+        "at": "2026-12-28T04:25:17Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "M 改派与夹持交接",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/f0edae3bb57c80f0f20184c39d3618eb527ce32b",
+        "at": "2026-12-28T04:25:02Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "M 改派与夹持交接",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/836a8f22892b1ad3385b4927a5c86a2a24275f36",
+        "at": "2026-12-28T04:21:03Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "M 改派与夹持交接",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/ef79092d039be7beda7209b1eb47d289e571060b",
+        "at": "2026-12-28T04:19:30Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "M 改派与夹持交接",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/e17daaf7910ce4177081c76f2340c975941bd432",
+        "at": "2026-12-28T04:18:06Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "M 改派与夹持交接",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/b15eb3e3e6ce2eb79ab91e4e42323f066ae427d1",
+        "at": "2026-12-28T04:17:51Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #22 · W→Q 对照迁移与成本记录",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/22",
+        "at": "2026-12-28T04:13:23Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #22 · W→Q 对照迁移与成本记录",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/22",
+        "at": "2026-12-28T04:11:48Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #21 · W 双组闭环与迁移起点快照",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/21",
+        "at": "2026-12-28T03:56:06Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #21 · W 双组闭环与迁移起点快照",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/21",
+        "at": "2026-12-28T03:55:15Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #20 · 连续改派、独立资源、在线选择与完整证据",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/20",
+        "at": "2026-12-28T03:33:03Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #20 · 连续改派、独立资源、在线选择与完整证据",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/20",
+        "at": "2026-12-28T03:28:26Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #19 · 连续改派、独立资源、在线选择与完整证据",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/19",
+        "at": "2026-12-27T13:35:43Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #19 · 连续改派、独立资源、在线选择与完整证据",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/19",
+        "at": "2026-12-27T13:34:36Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #18 · C++/Python 等价示例、动态接入与退出",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/18",
+        "at": "2026-12-27T13:19:21Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #18 · C++/Python 等价示例、动态接入与退出",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/18",
+        "at": "2026-12-27T13:17:57Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #17",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/17",
+        "at": "2026-12-27T12:59:51Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #17",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/17",
+        "at": "2026-12-27T12:59:34Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #16 · 自研决策内核与测试替身可替换，隔离迟到结果",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/16",
+        "at": "2026-12-27T12:55:29Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #16 · 自研决策内核与测试替身可替换，隔离迟到结果",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/16",
+        "at": "2026-12-27T12:54:26Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #15 · 事件处理、按资源仲裁与交接，回归 T05",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/15",
+        "at": "2026-12-27T12:33:19Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #15 · 事件处理、按资源仲裁与交接，回归 T05",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/15",
+        "at": "2026-12-27T12:31:29Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #14 · 分布式观测、快照与工具，注入过期和冲突",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/14",
+        "at": "2026-12-27T10:52:01Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #14 · 分布式观测、快照与工具，注入过期和冲突",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/14",
+        "at": "2026-12-27T10:51:35Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #13 · 共享异步模型网关、厂商适配与故障桩",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/13",
+        "at": "2026-12-27T10:49:55Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #13 · 共享异步模型网关、厂商适配与故障桩",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/13",
+        "at": "2026-12-27T10:49:31Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #12 · C++17 Agent Core、注册与生命周期、重启隔离",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/12",
+        "at": "2026-12-27T10:32:46Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #12 · C++17 Agent Core、注册与生命周期、重启隔离",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/12",
+        "at": "2026-12-27T10:32:11Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #11 · W 场景、独立判分与原生 R",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/11",
+        "at": "2026-12-27T10:29:12Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #11 · W 场景、独立判分与原生 R",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/11",
+        "at": "2026-12-27T10:28:34Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #10 · F 运行时、Agent SDK、分布式感知与模型网关",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/10",
+        "at": "2026-12-27T10:12:26Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #10 · F 运行时、Agent SDK、分布式感知与模型网关",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/10",
+        "at": "2026-12-27T10:11:36Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #9",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/9",
+        "at": "2026-12-27T09:30:34Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #9",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/9",
+        "at": "2026-12-27T09:30:05Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #8 · C++/Python Action 与异常回放",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/8",
+        "at": "2026-12-27T08:33:38Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #8 · C++/Python Action 与异常回放",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/8",
+        "at": "2026-12-27T08:32:58Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #7 · 接口、日志与连续改派示例",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/7",
+        "at": "2026-12-27T08:20:53Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #7 · 接口、日志与连续改派示例",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/7",
+        "at": "2026-12-27T08:19:32Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #6 · 英文双栏骨架、研究问题与文献对照",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/6",
+        "at": "2026-12-27T08:03:45Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #6 · 英文双栏骨架、研究问题与文献对照",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/6",
+        "at": "2026-12-27T08:03:26Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #5 · 英文双栏骨架、研究问题与文献对照",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/5",
+        "at": "2026-12-27T08:02:29Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #5 · 英文双栏骨架、研究问题与文献对照",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/5",
+        "at": "2026-12-27T08:01:45Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #4 · 夹持、接触与转运",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/4",
+        "at": "2026-12-27T07:52:03Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #4 · 夹持、接触与转运",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/4",
+        "at": "2026-12-27T07:47:20Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #3 · 轮式行驶与停稳",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/3",
+        "at": "2026-12-27T07:38:05Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #3 · 轮式行驶与停稳",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/3",
+        "at": "2026-12-27T07:33:19Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #2 · 四足行走、转向、停稳和支撑反馈",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/2",
+        "at": "2026-12-27T07:25:43Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #2 · 四足行走、转向、停稳和支撑反馈",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/2",
+        "at": "2026-12-27T07:21:31Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "PR 作者 · 已合并",
+        "title": "PR #1 · 目标环境与双向示例",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/1",
+        "at": "2026-12-27T06:57:10Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "创建 PR",
+        "title": "PR #1 · 目标环境与双向示例",
+        "url": "https://github.com/luyvzz/FD-RUA/pull/1",
+        "at": "2026-12-27T06:52:51Z"
+      }
+    ]
+  },
+  "local": {
+    "state": "已读取",
+    "active": {
+      "id": "t13-v1-003",
+      "completed": 245,
+      "total": 720,
+      "main": 184,
+      "ablation": 61,
+      "state": "采集中",
+      "updated": "2026-12-28T11:40:06+00:00"
+    },
+    "history": [
+      {
+        "id": "t13-v1-001",
+        "completed": 28,
+        "total": 720,
+        "main": 20,
+        "ablation": 8,
+        "state": "停机并隔离",
+        "updated": "2026-12-28T06:54:23+00:00"
+      },
+      {
+        "id": "t13-v1-002",
+        "completed": 120,
+        "total": 720,
+        "main": 90,
+        "ablation": 30,
+        "state": "未完成",
+        "updated": "2026-12-28T09:25:38+00:00"
+      }
+    ]
+  }
+}

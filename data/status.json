@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T04:40:36+00:00",
+  "updated": "2026-12-29T07:40:51+00:00",
   "tasks": [
     {
       "id": "T01",
@@ -244,8 +244,106 @@
     }
   ],
   "github": {
-    "updated": "2026-12-29T04:40:34+00:00",
+    "updated": "2026-12-29T07:40:51+00:00",
     "activity": [
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "投稿材料、作者确认与 RA-L 回执",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/3baaf2519dd2e841264be73135fc4949462e8164",
+        "at": "2026-12-29T07:27:53Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "投稿材料、作者确认与 RA-L 回执",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/8113e76133277f8024ca2fc1dfaf46b7d62539c3",
+        "at": "2026-12-29T06:45:53Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "投稿材料、作者确认与 RA-L 回执",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/1faca74ca469ea0ca7be14e021579916de335d59",
+        "at": "2026-12-29T06:28:38Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 a0dfbc0",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/a0dfbc0fd9810e6dcbe8ecb9256573884f749a84",
+        "at": "2026-12-29T06:17:49Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 a85acbf",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/a85acbf7d8ee04ff5296144f2ac96c637688a413",
+        "at": "2026-12-29T05:58:24Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 e7ba0c8",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/e7ba0c83fbeee932e4dfe09fc7485977a1e34163",
+        "at": "2026-12-29T05:53:45Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 561f0f0",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/561f0f0b680ba5d9a65310f267e478d1d2433bb9",
+        "at": "2026-12-29T05:36:17Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 c1544d4",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/c1544d423e4d1e999969125d018a5c7cf209f9d5",
+        "at": "2026-12-29T05:33:01Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 9a6e075",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/9a6e0757a3b386fd3de4937af7ac6f429597dd50",
+        "at": "2026-12-29T05:30:28Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 0ae36e3",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/0ae36e397b9c6987595e5931e2a7e07bef472f90",
+        "at": "2026-12-29T05:29:43Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 fecb7ec",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/fecb7ece758a7e9edabb12745cf53200976a9619",
+        "at": "2026-12-29T05:28:33Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 b08cad8",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/b08cad8fcb632f6370f28790809606cf85940c68",
+        "at": "2026-12-29T05:27:18Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 ecc279d",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/ecc279d5e95f7f4d7c8e996b11fca96579f7fa84",
+        "at": "2026-12-29T05:24:39Z"
+      },
+      {
+        "actor": "luyvzz",
+        "kind": "提交至主分支",
+        "title": "提交 43baa29",
+        "url": "https://github.com/luyvzz/FD-RUA/commit/43baa29f8f459c98522c6fae821339dd65437e73",
+        "at": "2026-12-29T05:18:06Z"
+      },
       {
         "actor": "luyvzz",
         "kind": "提交至主分支",
@@ -318,108 +416,10 @@
       },
       {
         "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "提交 1ef3c65",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/1ef3c65ff21f97253c39ce6139194eb7e122a1cd",
-        "at": "2026-12-29T03:42:13Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "正式协议与种子冻结",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/d54173626e5e29f910b41f0aac2f5e17db6af493",
-        "at": "2026-12-29T03:42:13Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "提交 0d0ad5a",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/0d0ad5ac701682a4252cf3a86fed89ad0c1365a0",
-        "at": "2026-12-29T02:25:32Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "提交 6250874",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/6250874f278219e3f4d16370c01ef43ef89e3e53",
-        "at": "2026-12-29T02:11:41Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "独立复现、结论和图表核查",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/a08abe6a6098395500cd8887c90106a6992ba53b",
-        "at": "2026-12-28T16:42:13Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "独立复现、结论和图表核查",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/4542db942d147a90fe1461745298147855127276",
-        "at": "2026-12-28T16:42:03Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "提交 1e962d8",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/1e962d87885918db2ebf461a8186c9d8b49daed7",
-        "at": "2026-12-28T16:39:56Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "独立复现、结论和图表核查",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/b0e80813d25fef0cf7cdf675cc677c3e8582c16a",
-        "at": "2026-12-28T16:36:15Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "分析脚本、主图表与结果稿",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/b6b8afcc81ec7e9897ef04be710a5bf73fc2c5a3",
-        "at": "2026-12-28T16:28:39Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "分析脚本、主图表与结果稿",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/19b33d39ffe387c95fcce32f3b05288ec25dd9ab",
-        "at": "2026-12-28T16:28:28Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "分析脚本、主图表与结果稿",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/af2a7d036bbbbbd017f254bc94c3c5fc4352faed",
-        "at": "2026-12-28T16:27:29Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "分析脚本、主图表与结果稿",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/6e5f61042f4b47c109c0bf6ca0fbb3685de0535a",
-        "at": "2026-12-28T16:25:37Z"
-      },
-      {
-        "actor": "luyvzz",
         "kind": "PR 作者 · 已合并",
         "title": "PR #27 · R/F 正式主对照 / F/P 与 F/V 配对消融",
         "url": "https://github.com/luyvzz/FD-RUA/pull/27",
         "at": "2026-12-28T16:19:31Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "提交 d0ec1b3",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/d0ec1b3f8b46ea740d7b1e54eec6a5fcf14e528c",
-        "at": "2026-12-28T16:18:45Z"
-      },
-      {
-        "actor": "luyvzz",
-        "kind": "提交至主分支",
-        "title": "提交 7c10dc2",
-        "url": "https://github.com/luyvzz/FD-RUA/commit/7c10dc227ff69223163d5b1be18aa226f71fbf16",
-        "at": "2026-12-28T16:18:26Z"
       },
       {
         "actor": "meltry1lis",
